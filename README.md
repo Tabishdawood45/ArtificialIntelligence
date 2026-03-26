@@ -99,7 +99,7 @@ LLMs are statistical models that predict the most likely sequence of words rathe
 
 * 📓 Custom Training Notebook: *(https://drive.google.com/drive/folders/1gticFJ6B-3_ExfVWdgGh3TpI30eTKyV3?usp=sharing)*
 * 📓 Model Investigation Notebook: *(https://colab.research.google.com/drive/181CrfZPazu_y1ABeAALD4wk1kYIEGqUs?usp=sharing)*
-* PowerPoint Presentation: *(https://unioulu-my.sharepoint.com/:p:/g/personal/t3raan02_students_oamk_fi/IQAxNqCqMyX7RolJaevIvG2LAdAZSPPYrQjYccxLMKzzXdc?e=UaYx9x)*
+* PowerPoint Presentation: *(https://unioulu-my.sharepoint.com/:p:/g/personal/t3raan02_students_oamk_fi/IQAxNqCqMyX7RolJaevIvG2LAdAZSPPYrQjYccxLMKzzXdc)*
 
 ---
 
